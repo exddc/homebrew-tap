@@ -1,8 +1,8 @@
 class Consuela < Formula
   desc "Reclaim disk space from Xcode leftovers, developer caches, and Docker"
   homepage "https://github.com/exddc/consuela"
-  url "https://github.com/exddc/consuela/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "801d6e5ae5d677437113937ab6fa1d3c2c8e1fb07ad72ab0a93d258cecb8f87b"
+  url "https://github.com/exddc/consuela/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "3d0f752c80d17e9d1e0c9f796085370fcf3c731e479833eaed610a20164a03b5"
   license "MIT"
 
   depends_on :macos
